@@ -1,7 +1,7 @@
 @echo off
 
 git config user.email "lauramiyukifujino@gmail.com"
-git config user.name "Laura Miyuki Barreto Fujino"
+git config user.name "lauramiyukifujino-svg"
 echo Git configurado com sucesso!
 pause
 
